@@ -31,7 +31,14 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# Firebase secrets — never commit real credentials
+GoogleService-Info.plist
+google-services.json
+serviceAccountKey*.json
+.firebaserc
 
 # typescript
 *.tsbuildinfo

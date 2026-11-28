@@ -6,8 +6,15 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "scheme": "ween",
     "ios": {
-      "supportsTablet": true
+      "bundleIdentifier": "com.fhthx.ween",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "supportsTablet": true,
+      "deploymentTarget": "17.0",
+      "entitlements": {
+        "com.apple.security.application-groups": ["group.com.fhthx.ween"]
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -20,6 +27,19 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "@react-native-firebase/app",
+      "@bacons/apple-targets",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ]
+    ]
   }
 }
